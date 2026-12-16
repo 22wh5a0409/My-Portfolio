@@ -1,3 +1,4 @@
+
 function Navbar() {
   return (
     <nav
@@ -21,6 +22,7 @@ function Navbar() {
           color: "white",
           fontSize: "35px",
           fontWeight: "bold",
+          margin: 0,
         }}
       >
         PORTFOLIO
@@ -35,12 +37,11 @@ function Navbar() {
           gap: "20px",
           alignItems: "center",
         }}
-
       >
         <a href="#home" style={linkStyle}>
-           Home
+          Home
         </a>
-        
+
         <a href="#education" style={linkStyle}>
           Education
         </a>
@@ -49,7 +50,11 @@ function Navbar() {
           Certifications
         </a>
 
-        <a href="#work">Work</a>
+        {/* WORK EXPERIENCE */}
+
+        <a href="#work" style={linkStyle}>
+          Work
+        </a>
 
         <a href="#about" style={linkStyle}>
           About Me
@@ -63,7 +68,12 @@ function Navbar() {
           Projects
         </a>
 
-        <a href="#contact">
+        {/* CONTACT BUTTON */}
+
+        <a
+          href="#contact"
+          style={{ textDecoration: "none" }}
+        >
           <button
             style={{
               padding: "12px 24px",
@@ -78,13 +88,16 @@ function Navbar() {
             Contact Me
           </button>
         </a>
+
       </div>
     </nav>
   );
 }
 
+/* COMMON NAVIGATION LINK STYLE */
+
 const linkStyle = {
-  color: "white",
+  color: "#ffffff",
   textDecoration: "none",
   fontWeight: "500",
   fontSize: "17px",
