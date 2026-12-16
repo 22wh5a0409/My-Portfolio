@@ -1,3 +1,4 @@
+
 function Projects() {
   const cardStyle = {
     background:
@@ -6,30 +7,64 @@ function Projects() {
     boxShadow: "0 18px 40px rgba(244, 242, 242, 0.24)",
     borderRadius: "24px",
     padding: "28px",
+    display: "flex",
+    flexDirection: "column",
+    minHeight: "330px",
   };
 
   const projects = [
     {
       title: "Personalized Financial Advisory System",
       desc: "ML-based advisory system using Python, Flask, Pandas, NumPy and Scikit-learn for personalized recommendations.",
-      tag: "Mechine Learning",
+      tag: "Machine Learning",
+      link: "https://github.com/22wh5a0409/Personalized-Financial-Advisory",
+      linkText: "View on GitHub",
+      type: "github",
     },
     {
       title: "Loan Analysis Dashboard",
       desc: "Interactive Power BI dashboard to visualize loan distribution, defaults and high-risk customers.",
       tag: "Data Analysis",
+      link: "ADD_YOUR_LOAN_DASHBOARD_GITHUB_URL",
+      linkText: "View on GitHub",
+      type: "github",
     },
     {
       title: "SIW Antenna for THz Applications",
       desc: "Substrate Integrated Waveguide antenna design for next-generation 6G/THz applications.",
       tag: "Antennas",
+      link: "/projects/siw-antenna.pdf",
+      linkText: "View Project PDF",
+      type: "pdf",
     },
     {
       title: "Flexible Multi-Band Antenna",
       desc: "Bio-inspired flexible antenna design for satellite communication, SAR imaging and 5.5G studies.",
       tag: "Antennas",
+      link: "/projects/flexible-antenna.pdf",
+      linkText: "View Project PDF",
+      type: "pdf",
     },
   ];
+
+  const buttonStyle = {
+    display: "inline-flex",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: "9px",
+    padding: "11px 18px",
+    border: "1px solid #22d3ee",
+    borderRadius: "25px",
+    color: "#22d3ee",
+    background: "transparent",
+    textDecoration: "none",
+    fontSize: "14px",
+    fontWeight: "700",
+    width: "fit-content",
+    marginTop: "auto",
+    paddingTop: "11px",
+    transition: "all 0.3s ease",
+  };
 
   return (
     <section
@@ -40,6 +75,9 @@ function Projects() {
       }}
     >
       <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
+
+        {/* SECTION TITLE */}
+
         <h2
           style={{
             margin: "0 0 40px",
@@ -52,15 +90,24 @@ function Projects() {
           Projects<span style={{ color: "#22d3ee" }}>.</span>
         </h2>
 
+        {/* PROJECT CARDS */}
+
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
+            gridTemplateColumns:
+              "repeat(auto-fit, minmax(280px, 1fr))",
             gap: "28px",
           }}
         >
           {projects.map((project) => (
-            <article key={project.title} style={cardStyle}>
+            <article
+              key={project.title}
+              style={cardStyle}
+            >
+
+              {/* PROJECT CATEGORY */}
+
               <div
                 style={{
                   display: "inline-block",
@@ -71,10 +118,13 @@ function Projects() {
                   fontSize: "13px",
                   fontWeight: 800,
                   marginBottom: "18px",
+                  width: "fit-content",
                 }}
               >
                 {project.tag}
               </div>
+
+              {/* PROJECT TITLE */}
 
               <h3
                 style={{
@@ -87,26 +137,49 @@ function Projects() {
                 {project.title}
               </h3>
 
+              {/* PROJECT DESCRIPTION */}
+
               <p
                 style={{
                   color: "rgba(255,255,255,0.72)",
                   lineHeight: 1.7,
-                  margin: 0,
+                  margin: "0 0 24px",
                 }}
               >
                 {project.desc}
               </p>
 
-              <div
-                style={{
-                  marginTop: "22px",
-                  color: "#22d3ee",
-                  fontWeight: 800,
-                  fontSize: "14px",
+              {/* PROJECT LINK */}
+
+              <a
+                href={project.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={buttonStyle}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.background = "#22d3ee";
+                  e.currentTarget.style.color = "#081225";
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.background = "transparent";
+                  e.currentTarget.style.color = "#22d3ee";
                 }}
               >
-               
-              </div>
+                {project.type === "github" ? (
+                  <>
+                    <span>⌘</span>
+                    {project.linkText}
+                    <span>↗</span>
+                  </>
+                ) : (
+                  <>
+                    <span>📄</span>
+                    {project.linkText}
+                    <span>↗</span>
+                  </>
+                )}
+              </a>
+
             </article>
           ))}
         </div>
