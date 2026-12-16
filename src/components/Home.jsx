@@ -1,3 +1,4 @@
+
 import homeImage from "../assets/home.png";
 
 function Home() {
@@ -12,6 +13,8 @@ function Home() {
         alignItems: "center",
         padding: "60px 80px",
         color: "white",
+        flexWrap: "wrap",
+        gap: "40px",
       }}
     >
       {/* LEFT SIDE */}
@@ -37,11 +40,11 @@ function Home() {
             marginBottom: "35px",
           }}
         >
-         Electronics and Communication Engineering Student
-         Passionate about Software Development,
-         Data Analytics, and Technology-Driven Innovation. 
-         Building practical solutions through programming,
-         machine learning, and engineering projects.
+          Electronics and Communication Engineering Student
+          Passionate about Software Development,
+          Data Analytics, and Technology-Driven Innovation.
+          Building practical solutions through programming,
+          machine learning, and engineering projects.
         </p>
 
         {/* BUTTONS */}
@@ -49,21 +52,26 @@ function Home() {
         <div
           style={{
             display: "flex",
-            gap: "20px",
+            gap: "15px",
+            flexWrap: "wrap",
+            alignItems: "center",
           }}
         >
           {/* HIRE ME BUTTON */}
 
-          <a href="#contact">
+          <a
+            href="#contact"
+            style={{ textDecoration: "none" }}
+          >
             <button
               style={{
-                padding: "15px 35px",
+                padding: "15px 30px",
                 borderRadius: "30px",
                 border: "none",
                 backgroundColor: "#22d3ee",
                 color: "white",
                 fontWeight: "bold",
-                fontSize: "16px",
+                fontSize: "15px",
                 cursor: "pointer",
                 boxShadow: "0 0 20px rgba(34,211,238,0.5)",
               }}
@@ -77,25 +85,47 @@ function Home() {
           <a
             href="/resume.pdf"
             download
-            style={{
-              textDecoration: "none",
-            }}
+            style={{ textDecoration: "none" }}
           >
             <button
               style={{
-                padding: "15px 35px",
+                padding: "15px 30px",
                 borderRadius: "30px",
                 border: "2px solid #22d3ee",
                 backgroundColor: "transparent",
                 color: "#22d3ee",
                 fontWeight: "bold",
-                fontSize: "16px",
+                fontSize: "15px",
                 cursor: "pointer",
               }}
             >
               Download Resume
             </button>
           </a>
+
+          {/* WORK EXPERIENCE BUTTON */}
+
+          <a
+            href="#work"
+            style={{ textDecoration: "none" }}
+          >
+            <button
+              style={{
+                padding: "15px 30px",
+                borderRadius: "30px",
+                border: "2px solid #22d3ee",
+                backgroundColor: "transparent",
+                color: "#22d3ee",
+                fontWeight: "bold",
+                fontSize: "15px",
+                cursor: "pointer",
+                transition: "0.3s ease",
+              }}
+            >
+              Work Experience
+            </button>
+          </a>
+
         </div>
       </div>
 
