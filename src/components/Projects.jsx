@@ -25,7 +25,7 @@ function Projects() {
       title: "Loan Analysis Dashboard",
       desc: "Interactive Power BI dashboard to visualize loan distribution, defaults and high-risk customers.",
       tag: "Data Analysis",
-      link: "ADD_YOUR_LOAN_DASHBOARD_GITHUB_URL",
+      link: "https://github.com/22wh5a0409/-Power-BI-Loan-Analysis-Dashboard",
       linkText: "View on GitHub",
       type: "github",
     },
