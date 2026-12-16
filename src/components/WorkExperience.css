@@ -1,0 +1,308 @@
+
+/* =====================================
+   WORK EXPERIENCE SECTION
+===================================== */
+
+.work-section {
+  width: 100%;
+  min-height: 100vh;
+  padding: 100px 7.5%;
+  background: #081225;
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+.work-layout {
+  max-width: 1500px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 0.9fr 1.5fr;
+
+  align-items: center;
+  gap: 55px;
+}
+
+/* =====================================
+   LEFT CONTENT
+===================================== */
+
+.work-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.work-heading span {
+  color: #22d3ee;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+}
+
+.work-heading h2 {
+  font-size: 48px;
+  font-weight: 600;
+  margin-top: 15px;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.work-intro {
+  max-width: 420px;
+  color: #b8c5d6;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =====================================
+   PROFESSIONAL WOMAN ILLUSTRATION
+===================================== */
+
+.work-illustration {
+  width: 100%;
+  max-width: 370px;
+  margin-top: 20px;
+}
+
+.work-illustration img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+
+  filter: drop-shadow(
+    0 8px 25px rgba(34, 211, 238, 0.10)
+  );
+
+  transition: transform 0.4s ease;
+}
+
+.work-illustration img:hover {
+  transform: translateY(-5px);
+}
+
+/* =====================================
+   TIMELINE SECTION
+===================================== */
+
+.work-timeline {
+  width: 100%;
+  padding: 20px 0;
+}
+
+.timeline-entry {
+  display: grid;
+
+  grid-template-columns:
+    minmax(130px, 0.9fr)
+    35px
+    minmax(180px, 1.4fr);
+
+  align-items: stretch;
+  gap: 18px;
+  min-height: 220px;
+}
+
+/* COMPANY NAME */
+
+.timeline-company {
+  text-align: right;
+}
+
+.timeline-company h3 {
+  font-size: 23px;
+  font-weight: 500;
+  color: #ffffff;
+  margin-bottom: 10px;
+  overflow-wrap: anywhere;
+}
+
+.timeline-company p {
+  color: #aeb9c8;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* CENTRAL TIMELINE LINE */
+
+.timeline-marker {
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+}
+
+.timeline-marker::before {
+  content: "";
+
+  position: absolute;
+  top: 10px;
+  bottom: 0;
+
+  left: 50%;
+  width: 1px;
+
+  background: #647080;
+
+  transform: translateX(-50%);
+}
+
+/* TIMELINE DOT */
+
+.timeline-dot {
+  position: relative;
+  z-index: 1;
+
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: #ffffff;
+  border: 2px solid #d8e1ea;
+
+  margin-top: 3px;
+
+  box-shadow:
+    0 0 10px rgba(34, 211, 238, 0.15);
+}
+
+/* JOB DESCRIPTION */
+
+.timeline-description {
+  padding-bottom: 30px;
+}
+
+.timeline-description h3 {
+  font-size: 23px;
+  font-weight: 500;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.timeline-description p {
+  color: #b8c5d6;
+  font-size: 14px;
+  line-height: 1.65;
+  max-width: 360px;
+}
+
+/* STATUS LABEL */
+
+.timeline-status {
+  display: inline-block;
+
+  margin-top: 15px;
+  padding: 6px 13px;
+
+  border: 1px solid #22d3ee;
+  border-radius: 20px;
+
+  color: #22d3ee;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+/* =====================================
+   TABLET RESPONSIVENESS
+===================================== */
+
+@media (max-width: 1000px) {
+
+  .work-section {
+    padding: 80px 5%;
+  }
+
+  .work-layout {
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 25px;
+  }
+
+  .work-heading h2 {
+    font-size: 38px;
+  }
+
+  .timeline-entry {
+    grid-template-columns:
+      minmax(100px, 0.8fr)
+      28px
+      minmax(150px, 1.2fr);
+
+    gap: 12px;
+    min-height: 220px;
+  }
+
+  .timeline-company h3,
+  .timeline-description h3 {
+    font-size: 19px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 650px) {
+
+  .work-section {
+    padding: 65px 6%;
+  }
+
+  .work-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .work-left {
+    align-items: center;
+    text-align: center;
+  }
+
+  .work-heading h2 {
+    font-size: 36px;
+  }
+
+  .work-intro {
+    font-size: 14px;
+  }
+
+  .work-illustration {
+    max-width: 260px;
+  }
+
+  .work-timeline {
+    padding: 15px 0;
+  }
+
+  .timeline-entry {
+    grid-template-columns:
+      minmax(85px, 0.8fr)
+      22px
+      minmax(115px, 1.2fr);
+
+    gap: 9px;
+    min-height: 190px;
+  }
+
+  .timeline-company h3,
+  .timeline-description h3 {
+    font-size: 16px;
+  }
+
+  .timeline-company p,
+  .timeline-description p {
+    font-size: 12px;
+  }
+
+  .timeline-dot {
+    width: 15px;
+    height: 15px;
+  }
+
+  .timeline-status {
+    font-size: 10px;
+    padding: 5px 8px;
+  }
+}
