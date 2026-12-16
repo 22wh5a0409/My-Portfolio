@@ -49,6 +49,8 @@ function Navbar() {
           Certifications
         </a>
 
+        <a href="#work">Work</a>
+
         <a href="#about" style={linkStyle}>
           About Me
         </a>
