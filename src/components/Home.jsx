@@ -13,6 +13,7 @@ function Home() {
         alignItems: "center",
         padding: "60px 80px",
         color: "white",
+        boxSizing: "border-box",
         flexWrap: "wrap",
         gap: "40px",
       }}
@@ -29,7 +30,9 @@ function Home() {
           }}
         >
           Hi, I'm <br />
-          <span style={{ color: "#22d3ee" }}>Kumari👋</span>
+          <span style={{ color: "#22d3ee" }}>
+            Kumari👋
+          </span>
         </h1>
 
         <p
@@ -52,7 +55,7 @@ function Home() {
         <div
           style={{
             display: "flex",
-            gap: "15px",
+            gap: "20px",
             flexWrap: "wrap",
             alignItems: "center",
           }}
@@ -61,17 +64,19 @@ function Home() {
 
           <a
             href="#contact"
-            style={{ textDecoration: "none" }}
+            style={{
+              textDecoration: "none",
+            }}
           >
             <button
               style={{
-                padding: "15px 30px",
+                padding: "15px 35px",
                 borderRadius: "30px",
                 border: "none",
                 backgroundColor: "#22d3ee",
                 color: "white",
                 fontWeight: "bold",
-                fontSize: "15px",
+                fontSize: "16px",
                 cursor: "pointer",
                 boxShadow: "0 0 20px rgba(34,211,238,0.5)",
               }}
@@ -85,44 +90,23 @@ function Home() {
           <a
             href="/resume.pdf"
             download
-            style={{ textDecoration: "none" }}
+            style={{
+              textDecoration: "none",
+            }}
           >
             <button
               style={{
-                padding: "15px 30px",
+                padding: "15px 35px",
                 borderRadius: "30px",
                 border: "2px solid #22d3ee",
                 backgroundColor: "transparent",
                 color: "#22d3ee",
                 fontWeight: "bold",
-                fontSize: "15px",
+                fontSize: "16px",
                 cursor: "pointer",
               }}
             >
               Download Resume
-            </button>
-          </a>
-
-          {/* WORK EXPERIENCE BUTTON */}
-
-          <a
-            href="#work"
-            style={{ textDecoration: "none" }}
-          >
-            <button
-              style={{
-                padding: "15px 30px",
-                borderRadius: "30px",
-                border: "2px solid #22d3ee",
-                backgroundColor: "transparent",
-                color: "#22d3ee",
-                fontWeight: "bold",
-                fontSize: "15px",
-                cursor: "pointer",
-                transition: "0.3s ease",
-              }}
-            >
-              Work Experience
             </button>
           </a>
 
@@ -146,7 +130,7 @@ function Home() {
       >
         <img
           src={homeImage}
-          alt="hero"
+          alt="Kumari portfolio illustration"
           style={{
             width: "360px",
             height: "360px",
@@ -154,8 +138,10 @@ function Home() {
           }}
         />
       </div>
+
     </section>
   );
 }
 
 export default Home;
+
